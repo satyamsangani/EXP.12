@@ -1,5 +1,8 @@
 
-#include<stdio.h>
+#include<stdio.h>/*    NAME : Satyam Sangani
+      CLASS : F-3
+      ROOLL NO. : IT-124     */
+
 
 void main()
 {
